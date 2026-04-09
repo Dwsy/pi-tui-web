@@ -1,0 +1,12 @@
+{
+  "name": "pi-tui-web",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run server.ts",
+    "start": "bun run server.ts"
+  },
+  "dependencies": {
+    "ejs": "^5.0.1"
+  }
+}

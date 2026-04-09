@@ -1,0 +1,1 @@
+{"type":"config","name":"pi-tui-web server startup performance","metricName":"startup_time_ms","metricUnit":"ms","bestDirection":"lower"}
